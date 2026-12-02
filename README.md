@@ -18,10 +18,10 @@ Web developer with 5+ years of remote work for businesses in Spain and Mexico. I
 ## Live client work
 
 - [culubret.es](https://culubret.es) — Elementor rebuild, Google Ads conversion tracking fix, web form → Zoho CRM integration
-- [nahualrealestate.com](https://nahualrealestate.com) — spam injection cleanup and hardening, automatic ES → EN translation on publish
+- [nahualrealestate.com](https://nahualrealestate.com) — property listings, custom forms, automatic ES → EN translation on publish
 - [improtrainingcenter.com](https://improtrainingcenter.com) — ongoing WordPress + Elementor development
 - Next.js CRM for a real estate agency (private) and a React landing page for a law firm (private)
-- planetaimpro.com — security audit of a compromised Laravel server
+- Security audits and malware cleanups for WordPress and Laravel sites (client names kept private)
 
 ## Contact
 
